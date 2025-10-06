@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Esquema | Ely</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:rgb(255, 255, 255); }
+
+    .portada{
+      width: 100%; height: 550px;
+    }
+    #vd {
+      height: 100%;
+      width: 100%;
+      object-fit: cover; /* Hace que se recorte bien al tamaño */
+    }
+    .cards {
+      border-radius: 12px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      background-color: #f1d6ffa6;
+      width: 220px;  /* tamaño fijo para lograr 5 en fila */
+      margin: 15px auto;
+      border: 2px solid #ffffff;
+      transition: all 0.5s cubic-bezier(0.23, 1, 0.320, 1);
+    }
+    .cards:hover {
+      box-shadow: 0 0 20px #c55aff;
+      border-color: #ffffff;
+    }
+    .image-card {
+      width: 200px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+    .card-title-center { font-size: 20px; text-align:center; margin-top:12px; font-weight:700; }
+    .card-footer { background: transparent; border-top: none; }
+    
+    /* 📌 Ajuste para 5 por fila */
+    .five-cols {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    p{
+      color: #c55aff; font-family: cursive; margin-left: 20px; font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="portada">
+    <video src="./vMorado.mp4" id="vd" autoplay muted loop playsinline></video>
+    <p>Ely Guzmán González — Ética profesional</p>
+  </div>
+
+
+  <div class="container my-4">
+    <div class="five-cols">
+
+      <!-- 10 tarjetas -->
+      <div class="cards">
+        <img src="./img/honestidad.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">HONESTIDAD</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc1">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c1">TSU</button>
+              </h2>
+              <div id="c1" class="accordion-collapse collapse" data-bs-parent="#acc1">
+                <div class="accordion-body">Siendo honesta con mis proyectos y avances, reconociendo errores y aprendiendo de ellos.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc1">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">Futuro</button>
+              </h2>
+              <div id="c2" class="accordion-collapse collapse" data-bs-parent="#acc1">
+                <div class="accordion-body">Trabajo honesto y limpio, transparencia y compromiso con mis proyectos.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/integridad.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">INTEGRIDAD</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc3">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">TSU</button>
+              </h2>
+              <div id="c3" class="accordion-collapse collapse" data-bs-parent="#acc3">
+                <div class="accordion-body">Aplico la integridad respetando las normas de la institución y trabajando de manera independiente, utilizando fuentes de información que me ayuden en mi aprendizaje.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc3">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c4">Futuro</button>
+              </h2>
+              <div id="c4" class="accordion-collapse collapse" data-bs-parent="#acc3">
+                <div class="accordion-body">En mi futuro profesional, seré íntegra al crear software seguro y confiable, siempre actuando con ética y responsabilidad en cada proyecto que emprenda.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/compromiso.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">COMPROMISO</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc5">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c5">TSU</button>
+              </h2>
+              <div id="c5" class="accordion-collapse collapse" data-bs-parent="#acc5">
+                <div class="accordion-body">Cumplo con mis responsabilidades académicas con esfuerzo y constancia. Aunque falle, sigo adelante porque me motiva el interés genuino por mi carrera.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc5">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c6">Futuro</button>
+              </h2>
+              <div id="c6" class="accordion-collapse collapse" data-bs-parent="#acc5">
+                <div class="accordion-body">Me comprometeré con cada proyecto, buscando siempre cumplir con calidad y puntualidad.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/lealtad.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">LEALTAD</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc7">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c7">TSU</button>
+              </h2>
+              <div id="c7" class="accordion-collapse collapse" data-bs-parent="#acc7">
+                <div class="accordion-body">Practico la lealtad en mi carrera, defendiendo con convicción mi futura profesión y siendo fiel a mis ideas en cada proyecto.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc7">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c8">Futuro</button>
+              </h2>
+              <div id="c8" class="accordion-collapse collapse" data-bs-parent="#acc7">
+                <div class="accordion-body">Ser leal a mi profesión, a mi equipo de trabajo y a los objetivos de la empresa donde colabore.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/ecuaminidad.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">ECUANIMIDAD</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc9">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c9">TSU</button>
+              </h2>
+              <div id="c9" class="accordion-collapse collapse" data-bs-parent="#acc9">
+                <div class="accordion-body">Mantengo la calma y el equilibrio ante los retos académicos y las opiniones distintas.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc9">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c10">Futuro</button>
+              </h2>
+              <div id="c10" class="accordion-collapse collapse" data-bs-parent="#acc9">
+                <div class="accordion-body">Cultivando el equilibrio entre mi vocación y una vida serena, donde el orden y la paz interior me acompañarán en cada paso.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- ---------------------------------------------------------------------------------Del 6 al 10 -->
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/dedicacion.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">DEDICACION</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc11">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c11">TSU</button>
+              </h2>
+              <div id="c11" class="accordion-collapse collapse" data-bs-parent="#acc11">
+                <div class="accordion-body">Pongo mi mejor esfuerzo en aprender, practicar y mejorar mis habilidades cada día.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc11">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c12">Futuro</button>
+              </h2>
+              <div id="c12" class="accordion-collapse collapse" data-bs-parent="#acc11">
+                <div class="accordion-body">Constancia en mi labor profesional, buscando siempre dar mi mejor versión.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/respeto.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">RESPETO</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc13">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c13">TSU</button>
+              </h2>
+              <div id="c13" class="accordion-collapse collapse" data-bs-parent="#acc13">
+                <div class="accordion-body">Lo pongo en practica cuando escucho, valoro y trato con cortesía a mis compañeros y docentes.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc13">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c14">Futuro</button>
+              </h2>
+              <div id="c14" class="accordion-collapse collapse" data-bs-parent="#acc13">
+                <div class="accordion-body">Respetaré a mis clientes, las ideas, el trabajo y los derechos de cada persona con la que colabore.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/responsabilidadCiudadana.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">RESPONSABILIDAD CIUDADANA</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc15">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c15">TSU</button>
+              </h2>
+              <div id="c15" class="accordion-collapse collapse" data-bs-parent="#acc15">
+                <div class="accordion-body">Cuando cumplo mis deberes académicos y contribuyo al bienestar de mi comunidad escolar.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc15">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c16">Futuro</button>
+              </h2>
+              <div id="c16" class="accordion-collapse collapse" data-bs-parent="#acc15">
+                <div class="accordion-body">Participaré activamente en el desarrollo social y tecnológico con ética y compromiso.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/excelencia.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">EXCELENCIA</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc17">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c17">TSU</button>
+              </h2>
+              <div id="c17" class="accordion-collapse collapse" data-bs-parent="#acc17">
+                <div class="accordion-body">Busco la excelencia entregando trabajos bien elaborados y con la mejor calidad posible.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc17">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c18">Futuro</button>
+              </h2>
+              <div id="c18" class="accordion-collapse collapse" data-bs-parent="#acc17">
+                <div class="accordion-body">Aspiraré a seguir creciendo, mejorando y alcanzando resultados que reflejen mi esfuerzo y profesionalismo.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- CARD -->
+      <div class="cards">
+        <img src="./img/conductaIntachable.png" class="image-card" alt="imagen1">
+        <div class="card-title-center">CONDUCTA INTACHABLE</div>
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc19">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c19">TSU</button>
+              </h2>
+              <div id="c19" class="accordion-collapse collapse" data-bs-parent="#acc19">
+                <div class="accordion-body">Cuando mantengo una actitud respetuosa, puntual y comprometida.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-footer w-100 pt-3">
+          <div class="accordion accordion-flush" id="acc19">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c20">Futuro</button>
+              </h2>
+              <div id="c20" class="accordion-collapse collapse" data-bs-parent="#acc19">
+                <div class="accordion-body">Seré una profesionista íntegra, confiable y un ejemplo de ética en mi entorno laboral.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </div> 
+  </div> 
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
